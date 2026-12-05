@@ -25,21 +25,23 @@ At Pfizer, I lead the development, validation/qualification, and deployment of A
 
 Selected projects:
 
-- **Automated echocardiography AI analysis system**. This project won Pfizer's Breakthrough Science & Innovation Award in 2021, the highest honor for an R&D colleague.
-  - [Paper (AJP Heart)](https://journals.physiology.org/doi/abs/10.1152/ajpheart.00208.2022)
-  - [Code on GitHub](https://github.com/pfizer-opensource/mouse-echo-neural-net)
-  - [AWS Blog](https://aws.amazon.com/blogs/industries/pfizers-echocardiography-analysis-framework-reduces-time-by-92-using-aws/)
+- **Automated echocardiography AI analysis system:**
+  - Pfizer Breakthrough Science & Innovation Award, 2021
+  - [AJP Heart publication](https://journals.physiology.org/doi/abs/10.1152/ajpheart.00208.2022)
+  - [Open-source code](https://github.com/pfizer-opensource/mouse-echo-neural-net)
+  - [AWS for Industries Blog Highlight](https://aws.amazon.com/blogs/industries/pfizers-echocardiography-analysis-framework-reduces-time-by-92-using-aws/)
 
-- **AI-enhanced tumor response assessments in clinical trials**, in collaboration with [Vysioneer](https://www.vysioneer.com/), to support earlier and more informed decision-making in oncology development.
-  - [ESMO 2023](https://doi.org/10.1016/j.annonc.2023.09.2452)
-  - [ESMO 2025](https://www.annalsofoncology.org/article/S0923-7534(25)03556-2/fulltext)
-  - [ESMO Daily Report](https://dailyreporter.esmo.org/esmo-congress-2025/ai-digital-oncology/new-artificial-intelligence-based-biomarkers-offer-early-insight-into-treatment-response)
+- **AI-enhanced tumor response assessment in clinical trials:**
   - [Neuro-Oncology Advances 2026](https://academic.oup.com/noa/article/8/1/vdag236/8787391)
+  - [ESMO Congress 2025 abstract](https://www.annalsofoncology.org/article/S0923-7534(25)03556-2/fulltext)
+  - [ESMO Daily Reporter 2025](https://dailyreporter.esmo.org/esmo-congress-2025/ai-digital-oncology/new-artificial-intelligence-based-biomarkers-offer-early-insight-into-treatment-response)
+  - [ESMO Congress 2023 abstract](https://doi.org/10.1016/j.annonc.2023.09.2452)
 
-- **Deep learning biomarker for PD-(L)1 response prediction** using routine CT scans, in collaboration with [Onc.AI](https://onc.ai/).
-  - [ASCO 2024](https://ascopubs.org/doi/10.1200/JCO.2024.42.16_suppl.102)
-  - [JCO CCI 2024](https://ascopubs.org/doi/10.1200/CCI.24.00133)
-  - [ASCO 2025](https://ascopubs.org/doi/abs/10.1200/JCO.2025.43.16_suppl.1559)
+- **Deep learning–based imaging biomarkers for predicting overall survival:**
+
+  - [JCO Clinical Cancer Informatics 2024](https://ascopubs.org/doi/10.1200/CCI.24.00133)
+  - [ASCO 2025 abstract](https://ascopubs.org/doi/abs/10.1200/JCO.2025.43.16_suppl.1559)
+  - [ASCO 2024 abstract](https://ascopubs.org/doi/10.1200/JCO.2024.42.16_suppl.102)
 
 ## Consortia and Public-Private Partnerships
 
