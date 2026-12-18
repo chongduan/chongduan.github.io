@@ -29,7 +29,7 @@ _**European Society for Medical Oncology (ESMO)**, Berlin, Germany, 2025_
 <br />
 
 **[Association of deep learning CT response assessment and interpretable components with overall survival in advanced NSCLC: Validation in a trial of sasanlimab and a real-world dataset](https://ascopubs.org/doi/abs/10.1200/JCO.2025.43.16_suppl.1559)**  
-Sako, Chiharu, Taly Schmidt, **Chong Duan**, Kevin Maresca, Alan C. Gowan, Shraddha Vyas, George R. Simon, Ravi Bharat Parikh, Petr Jordan, and Ronan Joseph Kelly     
+Chiharu Sako, Taly Schmidt, **Chong Duan**, Kevin Maresca, Alan C. Gowan, Shraddha Vyas, George R. Simon, Ravi Bharat Parikh, Petr Jordan, and Ronan Joseph Kelly     
 _**American Society of Clinical Oncology (ASCO)**, Chicago, IL, 2025_
 <br />
 <br />
@@ -47,7 +47,7 @@ _**American Society of Clinical Oncology (ASCO)**, Chicago, IL, 2024_
 <br />
 
 **[Machine Learning Can Distinguish Hypertrophic Cardiomyopathy, Cardiac Light Chain and Transthyretin Amyloidosis Using Cardiac Magnetic Resonance Imaging Data and Standard Clinical Information](https://doi.org/10.1016/j.jocmr.2024.100166)**  
-Weberling, L., Ochs, A., Benovoy, M., dem Siepen, F.A., Salatzki, J., Giannitsis, E., **Duan, C.**, Maresca, K., Zhang, Y., Moller, J., Friedrich, S., Schonland, S., Meder, B., Friedrich, M., Frey, N., Andre, F.     
+L. Weberling, A. Ochs, M. Benovoy, F. aus dem Siepen, J. Salatzki, E. Giannitsis, **C. Duan**, K. Maresca, Y. Zhang, J. Moller, S. Friedrich, S. Schonland, B. Meder, M. Friedrich, N. Frey, F. Andre     
 _**Society for Cardiovascular Magnetic Resonance (SCMR)**, London, UK, 2024_
 <br />
 <br />
