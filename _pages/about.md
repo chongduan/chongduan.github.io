@@ -43,6 +43,9 @@ Selected projects:
   - [ASCO 2025 abstract](https://ascopubs.org/doi/abs/10.1200/JCO.2025.43.16_suppl.1559)
   - [ASCO 2024 abstract](https://ascopubs.org/doi/10.1200/JCO.2024.42.16_suppl.102)
 
+- **Multimodal: imaging AI and ctDNA model for clinical outcomes**
+  - [WCLC 2026 abstract](https://www.jto.org/article/S1556-0864(26)01473-5/fulltext)
+
 ## Consortia and Public-Private Partnerships
 
 I also represent Pfizer in several public-private partnerships and consortia, including:
