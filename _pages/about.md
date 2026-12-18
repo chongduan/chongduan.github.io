@@ -38,7 +38,6 @@ Selected projects:
   - [ESMO Congress 2023 abstract](https://doi.org/10.1016/j.annonc.2023.09.2452)
 
 - **Deep learning–based imaging biomarkers for predicting overall survival:**
-
   - [JCO Clinical Cancer Informatics 2024](https://ascopubs.org/doi/10.1200/CCI.24.00133)
   - [ASCO 2025 abstract](https://ascopubs.org/doi/abs/10.1200/JCO.2025.43.16_suppl.1559)
   - [ASCO 2024 abstract](https://ascopubs.org/doi/10.1200/JCO.2024.42.16_suppl.102)
