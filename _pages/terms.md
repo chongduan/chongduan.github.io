@@ -1,7 +1,7 @@
 ---
 permalink: /terms/
 title: "Terms and Privacy Policy"
-modified: 2016-06-06
+modified: 2026-12-18
 ---
 
 {% include base_path %}
@@ -9,31 +9,21 @@ modified: 2016-06-06
 
 ## Privacy Policy
 
-The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
+The privacy of my visitors is important. This policy describes what information is collected when you visit this site and how it is used.
 
-First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+This site does not have user accounts, comments, or advertising, and I do not collect your name, email address, or any other personal information directly.
 
-### Log Files
+### Hosting
 
-Like many other websites, this site uses log files to help learn about when, from where, and how often traffic flows to this site. The information in these log files include:
+This site is hosted on [GitHub Pages](https://pages.github.com/). GitHub may collect technical information such as IP addresses as part of serving the site. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for details.
 
-* Internet Protocol addresses (IP)
-* Types of browser
-* Internet Service Provider (ISP)
-* Date and time stamp
-* Referring and exit pages
-* Number of clicks
+### Google Analytics
 
-All of this information is not linked to anything that is personally identifiable.
+This site uses Google Analytics 4 to understand how visitors find and use it. Google Analytics uses cookies and similar technologies to collect information such as:
 
-### Cookies and Web Beacons
+* Pages viewed and time spent on them
+* Referring sites
+* Browser, device type, and operating system
+* Approximate location (country and city), derived from your IP address, which Google does not store in Google Analytics 4
 
-When you visit this site "convenience" cookies are stored on your computer when you submit a comment to help you log in faster to [Disqus](http://disqus.com) the next time you leave a comment.
-
-Third-party advertisers may also place and read cookies on your browser and/or use web beacons to collect information. This site has no access or control over these cookies. You should review the respective privacy policies on any and all third-party ad servers for more information regarding their practices and how to opt-out.
-
-If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers' websites.
-
-#### Google Analytics
-
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](http://www.google.com/analytics/learn/privacy.html).
+This information is used only in aggregate and I do not attempt to identify individual visitors. You can learn more in the [Google Analytics privacy policy](https://policies.google.com/technologies/partner-sites), and you can opt out with the [Google Analytics Opt-out Browser Add-on](https://tools.google.com/dlpage/gaoptout). You can also disable cookies through your web browser options.

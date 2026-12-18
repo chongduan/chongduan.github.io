@@ -60,9 +60,9 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  "google-gtag" # false (default), "google-gtag" (GA4), "google", "google-universal", "custom"
   google:
-    tracking_id          :
+    tracking_id          : "G-KE9Q9KK10C" # GA4 measurement ID; nothing is loaded while blank
 
 
 # Site Author
