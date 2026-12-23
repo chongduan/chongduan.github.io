@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PUBLICATIONS (thumbnail + text entries)
+   PUBLICATIONS AND CONFERENCES (thumbnail + text entries)
    ========================================================================== */
 
 $pub-thumb-width            : 160px;
@@ -18,7 +18,6 @@ $pub-gap                    : 1.25em;
 
 .pub__thumb {
   flex: 0 0 $pub-thumb-width;
-  margin-right: $pub-gap;
 
   img {
     display: block;
@@ -36,14 +35,34 @@ $pub-gap                    : 1.25em;
   }
 }
 
+/* logos are not links, so no hover highlight */
+.pub__thumb--logo:hover img {
+  border-color: mix(#fff, $gray, 70%);
+}
+
+/* stand-in when no logo image is available */
+.pub__thumb--text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: $pub-thumb-height;
+  color: $dark-gray;
+  font-size: $type-size-4;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  border: 1px solid mix(#fff, $gray, 70%);
+  border-radius: $border-radius;
+}
+
 .pub__body {
   flex: 1 1 auto;
   min-width: 0;
+  margin-left: $pub-gap;
 }
 
 /* keep text aligned with entries that have a thumbnail */
 .pub--no-thumb {
-  padding-left: calc(#{$pub-thumb-width} + #{$pub-gap});
+  padding-left: $pub-thumb-width;
 }
 
 /* stack the thumbnail above the text on narrow screens */
@@ -64,7 +83,17 @@ $pub-gap                    : 1.25em;
     }
   }
 
+  .pub__body {
+    margin-left: 0;
+  }
+
   .pub--no-thumb {
     padding-left: 0;
+  }
+
+  /* logos don't need to be full width on phones */
+  .pub__thumb--logo img,
+  .pub__thumb--text {
+    max-width: 200px;
   }
 }
