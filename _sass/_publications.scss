@@ -1,0 +1,70 @@
+/* ==========================================================================
+   PUBLICATIONS (thumbnail + text entries)
+   ========================================================================== */
+
+$pub-thumb-width            : 160px;
+$pub-thumb-height           : 110px;
+$pub-gap                    : 1.25em;
+
+.pub {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 1.5em;
+
+  .pub__body p {
+    margin: 0;
+  }
+}
+
+.pub__thumb {
+  flex: 0 0 $pub-thumb-width;
+  margin-right: $pub-gap;
+
+  img {
+    display: block;
+    width: $pub-thumb-width;
+    height: $pub-thumb-height;
+    padding: 4px;
+    object-fit: contain;
+    background-color: #fff;
+    border: 1px solid mix(#fff, $gray, 70%);
+    border-radius: $border-radius;
+  }
+
+  &:hover img {
+    border-color: $link-color;
+  }
+}
+
+.pub__body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* keep text aligned with entries that have a thumbnail */
+.pub--no-thumb {
+  padding-left: calc(#{$pub-thumb-width} + #{$pub-gap});
+}
+
+/* stack the thumbnail above the text on narrow screens */
+@media (max-width: $small) {
+  .pub {
+    flex-direction: column;
+  }
+
+  .pub__thumb {
+    flex-basis: auto;
+    align-self: stretch;
+    margin: 0 0 0.75em;
+
+    img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+    }
+  }
+
+  .pub--no-thumb {
+    padding-left: 0;
+  }
+}
