@@ -5,7 +5,6 @@ modified: 2026-12-18
 ---
 
 {% include base_path %}
-{% include toc %}
 
 ## Privacy Policy
 
