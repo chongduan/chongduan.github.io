@@ -58,6 +58,34 @@
   font-size: $type-size-7;
 }
 
+/* In-flow site footer (the absolutely positioned .page__footer wrapper is disabled in default.html) */
+
+.site-footer {
+  @include container;
+  clear: both;
+  margin-top: 3em;
+  padding: 1.5em 1em 0;
+  color: $dark-gray;
+  font-size: $type-size-6;
+
+  @include breakpoint($x-large) {
+    max-width: $x-large;
+  }
+
+  &__copyright {
+    padding-top: 1em;
+    border-top: 1px solid mix(#fff, $gray, 70%);
+  }
+
+  a {
+    color: inherit;
+
+    &:hover {
+      color: $link-color;
+    }
+  }
+}
+
 .page__footer-follow {
   ul {
     margin: 0;
